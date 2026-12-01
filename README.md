@@ -76,4 +76,3 @@ Use $wkj-ppt-outline-creator to create a page-by-page PPT outline from my topic,
 - `ppt-story-designer` 要求正文、表格、图表和信息关系使用符合约定的可编辑对象，不能用整页图片或含文字、图表的局部复合截图冒充原生重构。
 - 只有在目标应用中实际打开并检查后，才能声称已通过 PowerPoint、WPS 或其他应用验证。
 - 仓库当前没有自动化测试、持续集成配置或许可证文件。未提供许可证时，不应自行推定代码和文档的使用或再分发权限。
-
